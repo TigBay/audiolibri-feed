@@ -144,9 +144,9 @@
     "duration": "00:23:14"
   },
   "ContentItem-90b904da-188b-47f4-a311-b569f75c0fbb": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30750097_1800.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30750097_1800.mp3",
     "date": "2026-11-03T16:36:00.000Z",
-    "resolvedAt": 1794956319406,
+    "resolvedAt": 1796186431797,
     "title": "02. Bambino bruciato",
     "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
     "link": "https://www.raiplaysound.it/audio/2026/11/Ad-alta-voce-del-03112026-90b904da-188b-47f4-a311-b569f75c0fbb.html",
@@ -234,9 +234,9 @@
     "duration": "00:16:20"
   },
   "ContentItem-53ccb685-00bf-4076-a21a-9205fc27794f": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30866092_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30866092_1800.mp3",
     "date": "2026-11-17T16:43:00.000Z",
-    "resolvedAt": 1794956318403,
+    "resolvedAt": 1796186431129,
     "title": "12. Bambino bruciato",
     "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
     "link": "https://www.raiplaysound.it/audio/2026/11/Ad-alta-voce-del-17112026-53ccb685-00bf-4076-a21a-9205fc27794f.html",
@@ -321,5 +321,14 @@
     "title": "Ad alta voce del 30/11/2026",
     "link": "https://www.raiplaysound.it/audio/2026/11/Ad-alta-voce-del-30112026-99b6ffb9-4ad9-4573-b641-833e57ba8625.html",
     "duration": "00:25:41"
+  },
+  "ContentItem-14bf9185-c2d3-42c6-a3f2-3cb0f6cfd540": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30980992_1800.mp3",
+    "date": "2026-12-01T17:06:00.000Z",
+    "resolvedAt": 1796186429925,
+    "title": "22. Bambino bruciato",
+    "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
+    "link": "https://www.raiplaysound.it/audio/2026/12/Ad-alta-voce-del-01122026-14bf9185-c2d3-42c6-a3f2-3cb0f6cfd540.html",
+    "duration": "00:22:27"
   }
 }
