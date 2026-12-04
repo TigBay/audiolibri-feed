@@ -162,9 +162,9 @@
     "duration": "00:17:34"
   },
   "ContentItem-69876add-83fc-4084-bcef-7ea0c3d4753c": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30768701_1800.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30768701_1800.mp3",
     "date": "2026-11-05T16:33:00.000Z",
-    "resolvedAt": 1795126612450,
+    "resolvedAt": 1796364345666,
     "title": "04. Bambino bruciato",
     "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
     "link": "https://www.raiplaysound.it/audio/2026/11/Ad-alta-voce-del-05112026-69876add-83fc-4084-bcef-7ea0c3d4753c.html",
@@ -254,7 +254,7 @@
   "ContentItem-d98b6d7e-0a1e-4343-bc92-6bd2586d6303": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30883390_1800.mp3",
     "date": "2026-11-19T16:42:00.000Z",
-    "resolvedAt": 1795126611123,
+    "resolvedAt": 1796364345084,
     "title": "14. Bambino bruciato",
     "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
     "link": "https://www.raiplaysound.it/audio/2026/11/Ad-alta-voce-del-19112026-d98b6d7e-0a1e-4343-bc92-6bd2586d6303.html",
@@ -339,5 +339,14 @@
     "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
     "link": "https://www.raiplaysound.it/audio/2026/12/Ad-alta-voce-del-02122026-782dfbd1-fce8-42ee-903a-d13fa6b458e9.html",
     "duration": "00:24:21"
+  },
+  "ContentItem-e8214c30-23fa-4b28-a70c-cab1d2b9bfa0": {
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30998213_1800.mp3",
+    "date": "2026-12-03T16:40:00.000Z",
+    "resolvedAt": 1796364344334,
+    "title": "24. Bambino bruciato",
+    "description": "Fausto Paravidino legge Bambino bruciato di Stig Dagerman",
+    "link": "https://www.raiplaysound.it/audio/2026/12/Ad-alta-voce-del-03122026-e8214c30-23fa-4b28-a70c-cab1d2b9bfa0.html",
+    "duration": "00:25:59"
   }
 }
